@@ -39,12 +39,12 @@ console.log(divs[0]);
 // divs[0].innerText="new unique value 1";
 // divs[1].innerText="new unique value 2";
 // divs[2].innerText="new unique value 3";
-let i=1;
+
 for(v of divs){
-    divs.innerText=``
+    v.innerText=``
 }
 let idx=1;
 for( d of divs){
-    console.log(d);
+    console.log(d.innerText=`new unique value ${idx}`);
     idx++;
 };
